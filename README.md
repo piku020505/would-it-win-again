@@ -1,5 +1,7 @@
 # Would it win again?
 
+[![1 in 4 winners lost the rematch](images/cover.jpg)](https://would-it-win-again.vercel.app)
+
 ![Table of the 107 re-run tests](images/screenshot.png)
 
 **Live:** https://would-it-win-again.vercel.app
