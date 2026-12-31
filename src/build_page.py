@@ -1,4 +1,4 @@
-"""Writes docs/data.js from the outputs and copies the page."""
+"""Writes docs/data.js from the outputs and copies the pages."""
 import json
 import pandas as pd
 
@@ -17,3 +17,4 @@ weeks = " ".join(f"{x['n']}:{100 * x['fail']:.1f}" for x in w)
 j = ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in rows)
 open("docs/data.js", "w").write("const TESTS=[\n" + j + "\n];\nconst WEEKS='" + weeks + "';\n")
 open("docs/index.html", "w").write(open("src/page.html").read())
+open("docs/report.html", "w").write(open("src/report.html").read())

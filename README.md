@@ -12,7 +12,7 @@ Upworthy sometimes ran the same A/B test twice. That makes it possible to check 
 - For six months in 2013 most tests were broken. 79% fail a simple traffic split check, against 2% outside that period.
 - When versions cost the same to ship, always taking the leader gained 16.9% over an average version. Waiting for 95% gained 2.7%.
 
-The page lists all 107 tests with both results, and has a calculator that shrinks your own test result. The rules I would give a team are in [LAUNCH_POLICY.md](LAUNCH_POLICY.md).
+The page has a calculator that shrinks your own test result. The [full report](https://would-it-win-again.vercel.app/report.html) lists all 107 tests with both results. The rules I would give a team are in [LAUNCH_POLICY.md](LAUNCH_POLICY.md).
 
 ## Run it
 
