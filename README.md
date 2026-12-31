@@ -1,6 +1,6 @@
 # Would it win again?
 
-[![Four spinning tops, three standing on blocks and one fallen on its side](images/cover-still.jpg)](https://would-it-win-again.vercel.app)
+[![The word WON with a half-eaten chocolate medal as the O](images/cover-2027.jpg)](https://would-it-win-again.vercel.app)
 
 ![Table of the 107 re-run tests](images/screenshot.png)
 
