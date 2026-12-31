@@ -1,6 +1,6 @@
 # Would it win again?
 
-[![1 in 4 winners lost the rematch](images/cover-2026.jpg)](https://would-it-win-again.vercel.app)
+[![Four spinning tops, three standing on blocks and one fallen on its side](images/cover-still.jpg)](https://would-it-win-again.vercel.app)
 
 ![Table of the 107 re-run tests](images/screenshot.png)
 
